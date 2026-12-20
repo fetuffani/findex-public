@@ -30,7 +30,8 @@ wiki documents the upcoming version.
 ## Highlights
 
 - Results on every keystroke from millions of files; low-priority background indexing; live updates.
-- Everything-style menus, Options dialog, shortcuts editor, bookmarks, filters, run history, tray icon and
+- Search tabs, a Filters and Bookmarks sidebar, Everything-style menus, Options dialog, shortcuts editor,
+  run history, tray icon and
   global hotkeys.
 - Result columns for size, dates, attributes, type, owner, hashes, media and document properties;
   thumbnail layouts.
