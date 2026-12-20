@@ -1,30 +1,48 @@
 # findex
 
 Instant file search for Linux and Windows. Type, and see matching files from your whole disk on every
-keystroke.
+keystroke. Search syntax follows *Everything* (wildcards, `ext:`, `size:`, `dm:`, regex, content search,
+pinyin and more).
 
 ## Download
 
-Get the latest build from **[Releases](https://github.com/fetuffani/findex-public/releases)**.
+Builds are published on **[Releases](https://github.com/fetuffani/findex-public/releases)**. Verify downloads
+against `SHA256SUMS`.
 
 | System | File |
 |---|---|
-| Windows x64 | `findex-<version>-windows-x86_64.zip` |
-| Linux x64 | `findex-<version>-linux-x86_64.tar.gz` |
+| Windows x64 / ARM64 | `findex-<version>-windows-x86_64.zip` / `-windows-arm64.zip` |
+| Linux x64 / ARM64 | `findex-<version>-linux-x86_64.tar.gz` / `-linux-arm64.tar.gz` |
 
-Verify downloads against `SHA256SUMS`.
+The last public build is a 0.1.0 test build. Development continues on the next version: see the
+**[Changelog](https://github.com/fetuffani/findex-public/wiki/Changelog)** for everything added since. The
+wiki documents the upcoming version.
 
-### Windows quick start
+### Quick start
 
-1. Unzip anywhere, for example `C:\Program Files\findex`.
-2. Run `findexd.exe` (the indexer). Leave it running.
-3. Run `findex-gui.exe` and start typing.
+1. Unzip anywhere (for example `C:\Program Files\findex` or `~/findex`).
+2. Run `findex-gui` and start typing. It indexes your drives in the background and saves the index, so the
+   next start is instant. Running the `findexd` indexer service is optional.
 
-`findex-gui.exe` also works on its own: without the indexer it builds an index itself (the status bar
-shows *Embedded mode*).
+> Builds are not code-signed yet: Windows may warn about an unknown publisher. Click
+> *More info → Run anyway*.
 
-> These are early test builds and Windows may warn that the app is from an unknown publisher (the
-> binaries are not code-signed yet). Click *More info → Run anyway*.
+## Highlights
+
+- Results on every keystroke from millions of files; low-priority background indexing; live updates.
+- Everything-style menus, Options dialog, shortcuts editor, bookmarks, filters, run history, tray icon and
+  global hotkeys.
+- Result columns for size, dates, attributes, type, owner, hashes, media and document properties;
+  thumbnail layouts.
+- Content search inside documents (PDF, Office, OpenDocument, EPUB and text).
+- Disk usage view with treemap, growth history and scan comparison.
+- Command-line search, a built-in HTTP server and remote search from the desktop app.
+- English and Portuguese (Brazil) interface; more languages can be added.
+
+## Documentation
+
+The **[wiki](https://github.com/fetuffani/findex-public/wiki)** covers installation, search syntax, the
+desktop app, command line, configuration and the HTTP server.
 
 ## Website
 
