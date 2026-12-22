@@ -16,8 +16,10 @@ against `SHA256SUMS`.
 
 | System | File |
 |---|---|
-| Windows, 64-bit | `findex-<version>-windows-x86_64.zip` |
-| Linux, 64-bit | `findex-<version>-linux-x86_64.tar.gz` |
+| Windows x86_64 (most PCs) | `findex-<version>-windows-x86_64.zip` |
+| Windows ARM64 | Planned, not available yet |
+| Linux x86_64 (most PCs) | `findex-<version>-linux-x86_64.tar.gz` |
+| Linux ARM64 | `findex-<version>-linux-arm64.tar.gz` |
 | macOS | Planned, not available yet |
 
 The last public build is a 0.1.0 test build. Development continues on the next version: see the
