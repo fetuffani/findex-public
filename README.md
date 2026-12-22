@@ -1,4 +1,9 @@
-# findex
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo.png" alt="Findex" width="420">
+  </picture>
+</p>
 
 Instant file search for Linux and Windows. Type, and see matching files from your whole disk on every
 keystroke. Search syntax follows *Everything* (wildcards, `ext:`, `size:`, `dm:`, regex, content search,
@@ -48,3 +53,9 @@ desktop app, command line, configuration and the HTTP server.
 ## Website
 
 Coming soon.
+
+## About
+
+Created by [fetuffani](https://github.com/fetuffani). [About findex](https://github.com/fetuffani/findex-public/wiki/About) ·
+[Support findex](https://github.com/fetuffani/findex-public/wiki/Donate) ·
+[Updating](https://github.com/fetuffani/findex-public/wiki/Updating)
