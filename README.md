@@ -58,8 +58,8 @@ Portuguese.
 
 ## About
 
-Created by [fetuffani](https://github.com/fetuffani). findex is free to use. Its source code is not public at the
-moment: this repository holds the downloads, the documentation and the issue tracker.
+Created by [fetuffani](https://github.com/fetuffani). findex is [freeware](LICENSE): free for everyone,
+including companies, but it may not be modified or sold. Its source code is not public: this repository holds the downloads, the documentation and the issue tracker.
 
 [About findex](https://github.com/fetuffani/findex-public/wiki/About) ·
 [Support findex](https://github.com/fetuffani/findex-public/wiki/Donate) ·
