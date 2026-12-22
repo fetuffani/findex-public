@@ -17,10 +17,8 @@ against `SHA256SUMS`.
 | System | File |
 |---|---|
 | Windows x86_64 (most PCs) | `findex-<version>-windows-x86_64.zip` |
-| Windows ARM64 | Planned, not available yet |
 | Linux x86_64 (most PCs) | `findex-<version>-linux-x86_64.tar.gz` |
-| Linux ARM64 | `findex-<version>-linux-arm64.tar.gz` |
-| macOS | Planned, not available yet |
+| Windows ARM64, Linux ARM64, macOS | Planned, not available yet |
 
 The last public build is a 0.1.0 test build. Development continues on the next version: see the
 **[Changelog](https://github.com/fetuffani/findex-public/wiki/Changelog)** for everything added since. The
