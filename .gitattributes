@@ -1,0 +1,5 @@
+# GitHub adds "Source code" archives to every release and they cannot be turned off.
+# They only hold this public repository; keep them down to the README.
+assets export-ignore
+.github export-ignore
+.gitattributes export-ignore
