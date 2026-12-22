@@ -1,0 +1,61 @@
+name: Bug report
+description: Something does not work as it should
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve findex. You can write in English or Portuguese.
+        Issues are public: hide file names, folders or addresses you would rather not share.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      placeholder: |
+        1. Open ...
+        2. Search for ...
+        3. Click ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: findex version
+      description: Shown in Help → About.
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, Linux, Other]
+    validations:
+      required: true
+  - type: input
+    id: system-details
+    attributes:
+      label: System details
+      description: On Linux, the distribution and desktop. On Windows, whether findex ran as administrator.
+      placeholder: Fedora 43, KDE, Wayland
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [Desktop app, Indexing, Search syntax, Disk usage, Command line (findex), Indexer service (findexd), HTTP or ETP/FTP server, Updates, Other]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        If findex closed unexpectedly, paste `crash.log` from the [data folder](https://github.com/fetuffani/findex-public/wiki/FAQ#where-are-the-index-and-the-logs).
+        For other problems, start `findex-gui` from a terminal with `FINDEX_LOG=info` and paste the output.
+      render: text

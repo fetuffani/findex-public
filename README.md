@@ -16,8 +16,8 @@ against `SHA256SUMS`.
 
 | System | File |
 |---|---|
-| Windows x64 / ARM64 | `findex-<version>-windows-x86_64.zip` / `-windows-arm64.zip` |
-| Linux x64 / ARM64 | `findex-<version>-linux-x86_64.tar.gz` / `-linux-arm64.tar.gz` |
+| Windows, 64-bit | `findex-<version>-windows-x86_64.zip` |
+| Linux, 64-bit | `findex-<version>-linux-x86_64.tar.gz` |
 
 The last public build is a 0.1.0 test build. Development continues on the next version: see the
 **[Changelog](https://github.com/fetuffani/findex-public/wiki/Changelog)** for everything added since. The
@@ -50,12 +50,18 @@ wiki documents the upcoming version.
 The **[wiki](https://github.com/fetuffani/findex-public/wiki)** covers installation, search syntax, the
 desktop app, command line, configuration and the HTTP server.
 
-## Website
+## Problems and suggestions
 
-Coming soon.
+[Report a bug or suggest a feature](https://github.com/fetuffani/findex-public/issues/new/choose), in English or
+Portuguese.
 
 ## About
 
-Created by [fetuffani](https://github.com/fetuffani). [About findex](https://github.com/fetuffani/findex-public/wiki/About) ·
+Created by [fetuffani](https://github.com/fetuffani). findex is free to use. Its source code is not public at the
+moment: this repository holds the downloads, the documentation and the issue tracker.
+
+[About findex](https://github.com/fetuffani/findex-public/wiki/About) ·
 [Support findex](https://github.com/fetuffani/findex-public/wiki/Donate) ·
 [Updating](https://github.com/fetuffani/findex-public/wiki/Updating)
+
+<a href="https://slint.dev"><img src="assets/made-with-slint.png" alt="Made with Slint" height="80"></a>

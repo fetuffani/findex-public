@@ -1,0 +1,31 @@
+name: Suggestion
+description: Propose a new feature or an improvement
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Portuguese. One suggestion per issue makes them easier to follow.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The situation or problem, before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could findex help?
+      description: Your idea. A drawing or a screenshot of another program is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [Desktop app, Indexing, Search syntax, Disk usage, Command line (findex), Indexer service (findexd), HTTP or ETP/FTP server, Documentation or translation, Other]
