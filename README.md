@@ -22,7 +22,7 @@ against `SHA256SUMS`.
 | Other Linux x86_64 | `findex-<version>-linux-x86_64.tar.gz` |
 | Windows ARM64, Linux ARM64, macOS | Planned, not available yet |
 
-The latest build is **0.3.2**, a pre-release for Linux; Windows and `.rpm` stay on 0.3.1 for now. See the
+The latest build is **0.4.0**, a pre-release for Linux; Windows and `.rpm` stay on 0.3.1 for now. See the
 **[Changelog](https://github.com/fetuffani/findex-public/wiki/Changelog)** for what is new, and
 [how to check a download](https://github.com/fetuffani/findex-public/wiki/FAQ#how-do-i-check-a-download-myself).
 
