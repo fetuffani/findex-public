@@ -17,10 +17,12 @@ against `SHA256SUMS`.
 | System | File |
 |---|---|
 | Windows x86_64 (most PCs) | `findex-<version>-windows-x86_64.zip` |
-| Linux x86_64 (most PCs) | `findex-<version>-linux-x86_64.tar.gz` |
+| Debian, Ubuntu, Linux Mint x86_64 | `findex-search_<version>_amd64.deb` |
+| Fedora and other RPM systems x86_64 | `findex-search-<version>-1.x86_64.rpm` |
+| Other Linux x86_64 | `findex-<version>-linux-x86_64.tar.gz` |
 | Windows ARM64, Linux ARM64, macOS | Planned, not available yet |
 
-The latest build is **0.3.0**, a pre-release. See the
+The latest build is **0.3.1**, a pre-release. See the
 **[Changelog](https://github.com/fetuffani/findex-public/wiki/Changelog)** for what is new, and
 [how to check a download](https://github.com/fetuffani/findex-public/wiki/FAQ#how-do-i-check-a-download-myself).
 
